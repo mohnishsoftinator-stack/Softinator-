@@ -1,0 +1,2 @@
+# Softinator-
+Daily work flow 
